@@ -1,0 +1,343 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   ตั้งค่าพื้นฐาน
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Prompt',sans-serif;
+}
+
+body{
+    background:#f4fbff;
+    color:#333;
+    line-height:1.8;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+    background:#87CEFA;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:17px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#0d3b66;
+}
+
+.active{
+    font-weight:bold;
+    border-bottom:3px solid white;
+    padding-bottom:5px;
+}
+
+/* ===========================
+   Hero
+=========================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:80px 8%;
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h2{
+    color:#4aa3df;
+}
+
+.hero-text h1{
+    font-size:52px;
+    margin:10px 0;
+}
+
+.hero-text h3{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    max-width:600px;
+}
+
+/* ===========================
+   รูปโปรไฟล์
+=========================== */
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+/* ===========================
+   ปุ่ม
+=========================== */
+
+.button-group{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#87CEFA;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+    margin-right:15px;
+}
+
+.btn:hover{
+    background:#5fb9f5;
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+    background:white;
+    color:#4aa3df;
+    border:2px solid #87CEFA;
+}
+
+.btn-outline:hover{
+    background:#87CEFA;
+    color:white;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:60px 8%;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    font-size:45px;
+    margin-bottom:15px;
+    color:#4aa3df;
+}
+
+/* ===========================
+   Page Title
+=========================== */
+
+.page-title{
+    background:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.page-title h1{
+    color:#4aa3df;
+    font-size:40px;
+}
+
+.page-title p{
+    color:#666;
+}
+
+/* ===========================
+   About
+=========================== */
+
+.about-container{
+    width:85%;
+    margin:auto;
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+    padding:60px 0;
+}
+
+.about-image{
+    flex:1;
+    text-align:center;
+}
+
+.about-image img{
+    width:320px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.about-content{
+    flex:2;
+}
+
+.about-content h2{
+    color:#4aa3df;
+    margin:25px 0 15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+ul{
+    padding-left:20px;
+}
+
+ul li{
+    margin:10px 0;
+}
+
+/* ===========================
+   Skill
+=========================== */
+
+.skill{
+    margin:20px 0;
+}
+
+.bar{
+    width:100%;
+    height:15px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.bar div{
+    height:100%;
+}
+
+.html{
+    width:90%;
+    background:#87CEFA;
+}
+
+.css{
+    width:80%;
+    background:#6ec6ff;
+}
+
+.js{
+    width:70%;
+    background:#42a5f5;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    background:#87CEFA;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    display:inline-block;
+    margin:10px;
+}
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-image{
+    margin-bottom:40px;
+}
+
+.hero-text h1{
+    font-size:38px;
+}
+
+.about-container{
+    flex-direction:column;
+}
+
+.about-content{
+    text-align:center;
+}
+
+table{
+    text-align:left;
+}
+
+}
